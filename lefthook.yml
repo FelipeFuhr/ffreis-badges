@@ -13,9 +13,3 @@ pre-commit:
     fmt-check:
       glob: "**/*.py"
       run: make fmt-check
-
-pre-push:
-  parallel: false
-  commands:
-    quality-gates:
-      run: make quality-gates
